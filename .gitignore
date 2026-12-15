@@ -1,0 +1,7 @@
+.DS_Store
+
+build/
+*.aof
+*.pcap
+.cache/
+compile_commands.json

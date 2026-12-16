@@ -1,0 +1,7 @@
+build/
+tests/
+.devcontainer/
+.git/
+.github/
+*.aof
+*.pcap

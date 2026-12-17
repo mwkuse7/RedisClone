@@ -1,0 +1,11 @@
+FROM ubuntu:24.04
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential cmake ninja-build git ca-certificates \
+    gdb strace valgrind clangd clang-format \
+    redis-server redis-tools \
+    netcat-openbsd iproute2 lsof tcpdump procps xxd less \
+&& rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work
+CMD ["sleep", "infinity"]

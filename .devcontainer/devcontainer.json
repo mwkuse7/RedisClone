@@ -1,0 +1,22 @@
+{
+    "name": "RedisClone (ARM64 Linux)",
+    "dockerComposeFile": "../compose.yaml",
+    "service": "dev",
+    "workspaceFolder": "/work",
+    "shutdownAction": "none",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "llvm-vs-code-extensions.vscode-clangd",
+                "ms-vscode.cmake-tools",
+                "ms-vscode.cpptools"
+            ],
+            "settings": {
+                "clangd.path": "/usr/bin/clangd",
+                "clangd.arguments": ["--compile-comands-dir=/work/build/debug", "--background-index"],
+                "C_Cpp.intelliSenseEngine": "disabled",
+                "cmake.configureOnOpen": false
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+DEL a b
+SET a 1
+INCR a
+GET a
+GET nothere
+SET b 5 EX 100
+EXPIRE nothere 10
+DEL a b
